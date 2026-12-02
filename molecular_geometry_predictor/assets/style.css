@@ -1,0 +1,245 @@
+/* Modern Dark Navy & Blue Scientific Dashboard Theme */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap');
+
+:root {
+    --bg-primary: #060d1f;
+    --bg-secondary: #0b1630;
+    --bg-card: rgba(15, 30, 61, 0.78);
+    --bg-card-hover: rgba(20, 40, 82, 0.88);
+    --border-accent: rgba(56, 189, 248, 0.25);
+    --border-strong: rgba(56, 189, 248, 0.55);
+    --text-primary: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --accent-cyan: #38bdf8;
+    --accent-blue: #3b82f6;
+    --accent-indigo: #818cf8;
+    --success-green: #34d399;
+    --warning-amber: #fbbf24;
+}
+
+html, body, [class*="css"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    color: var(--text-primary);
+}
+
+.stApp {
+    background: radial-gradient(circle at 15% 15%, #0f254d 0%, #071127 45%, #040917 100%);
+    color: var(--text-primary);
+}
+
+/* Sidebar styling */
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #07122a 0%, #040a18 100%);
+    border-right: 1px solid var(--border-accent);
+}
+
+section[data-testid="stSidebar"] .stRadio label {
+    color: var(--text-secondary) !important;
+    font-weight: 500;
+    padding: 0.35rem 0.4rem;
+    border-radius: 8px;
+}
+
+/* Hero Banner */
+.hero-banner {
+    background: linear-gradient(135deg, rgba(14, 39, 82, 0.92) 0%, rgba(10, 25, 56, 0.95) 60%, rgba(30, 58, 138, 0.65) 100%);
+    border: 1px solid var(--border-strong);
+    border-radius: 18px;
+    padding: 1.8rem 2.1rem;
+    margin-bottom: 1.4rem;
+    box-shadow: 0 18px 40px rgba(2, 6, 23, 0.55), inset 0 1px 0 rgba(125, 211, 252, 0.16);
+}
+
+.hero-badge {
+    display: inline-block;
+    background: rgba(56, 189, 248, 0.14);
+    border: 1px solid rgba(56, 189, 248, 0.4);
+    color: #7dd3fc;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.28rem 0.72rem;
+    border-radius: 999px;
+    margin-bottom: 0.75rem;
+}
+
+.hero-title {
+    font-size: 2.05rem;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    color: #f8fafc;
+    margin: 0 0 0.35rem 0;
+    line-height: 1.2;
+}
+
+.hero-subtitle {
+    font-size: 1.03rem;
+    color: #bae6fd;
+    margin: 0;
+    font-weight: 400;
+}
+
+/* Scientific Cards */
+.sci-card {
+    background: linear-gradient(160deg, rgba(15, 31, 64, 0.86) 0%, rgba(9, 20, 44, 0.92) 100%);
+    border: 1px solid var(--border-accent);
+    border-radius: 16px;
+    padding: 1.25rem 1.35rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 10px 26px rgba(2, 6, 23, 0.45);
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.sci-card:hover {
+    border-color: rgba(56, 189, 248, 0.48);
+}
+
+.sci-card h3, .sci-card h4 {
+    color: #e0f2fe;
+    margin-top: 0;
+    margin-bottom: 0.55rem;
+    font-weight: 700;
+}
+
+.sci-card p, .sci-card li {
+    color: var(--text-secondary);
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+/* KPI / Metric Card */
+.metric-tile {
+    background: linear-gradient(165deg, rgba(16, 36, 74, 0.92), rgba(10, 22, 49, 0.94));
+    border: 1px solid rgba(56, 189, 248, 0.28);
+    border-radius: 14px;
+    padding: 0.95rem 1.1rem;
+    margin-bottom: 0.8rem;
+    box-shadow: 0 8px 20px rgba(2, 6, 23, 0.38);
+}
+
+.metric-label {
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #7dd3fc;
+    font-weight: 700;
+    margin-bottom: 0.3rem;
+}
+
+.metric-value {
+    font-size: 1.32rem;
+    font-weight: 700;
+    color: #f8fafc;
+    line-height: 1.25;
+}
+
+.metric-mono {
+    font-family: 'JetBrains Mono', monospace;
+    color: #38bdf8;
+}
+
+.metric-sub {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-top: 0.25rem;
+}
+
+/* Badges */
+.axe-pill {
+    display: inline-block;
+    font-family: 'JetBrains Mono', monospace;
+    background: rgba(59, 130, 246, 0.2);
+    border: 1px solid rgba(96, 165, 250, 0.45);
+    color: #93c5fd;
+    padding: 0.22rem 0.65rem;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.formula-pill {
+    display: inline-block;
+    background: rgba(56, 189, 248, 0.13);
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    color: #bae6fd;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    margin: 0.15rem 0.22rem 0.15rem 0;
+}
+
+/* Explanation Box */
+.explanation-box {
+    background: linear-gradient(135deg, rgba(14, 34, 68, 0.9), rgba(17, 24, 54, 0.9));
+    border-left: 4px solid #38bdf8;
+    border-top: 1px solid rgba(56, 189, 248, 0.22);
+    border-right: 1px solid rgba(56, 189, 248, 0.22);
+    border-bottom: 1px solid rgba(56, 189, 248, 0.22);
+    border-radius: 12px;
+    padding: 1.15rem 1.35rem;
+    color: #e2e8f0;
+    line-height: 1.68;
+    margin-top: 0.6rem;
+    margin-bottom: 1rem;
+}
+
+/* Streamlit Buttons */
+div.stButton > button {
+    border-radius: 10px;
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    background: linear-gradient(135deg, #0f2a57 0%, #163b78 100%);
+    color: #f8fafc;
+    font-weight: 600;
+    transition: all 0.18s ease;
+    box-shadow: 0 4px 14px rgba(2, 6, 23, 0.35);
+}
+
+div.stButton > button:hover {
+    border-color: #38bdf8;
+    background: linear-gradient(135deg, #163d7a 0%, #1d4ed8 100%);
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+div.stButton > button[kind="primary"] {
+    background: linear-gradient(135deg, #0284c7 0%, #2563eb 100%);
+    border: 1px solid #38bdf8;
+}
+
+div.stDownloadButton > button {
+    border-radius: 10px;
+    border: 1px solid rgba(52, 211, 153, 0.45);
+    background: linear-gradient(135deg, #064e3b 0%, #047857 100%);
+    color: #ecfdf5;
+    font-weight: 600;
+}
+
+/* Inputs and Selectboxes */
+.stTextInput input, .stSelectbox div[data-baseweb="select"] > div {
+    background-color: rgba(11, 22, 48, 0.92) !important;
+    border-color: rgba(56, 189, 248, 0.32) !important;
+    color: #f8fafc !important;
+    border-radius: 10px !important;
+}
+
+/* Dataframe / Table */
+[data-testid="stDataFrame"] {
+    border: 1px solid rgba(56, 189, 248, 0.24);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Viewer Frame */
+.viewer-header {
+    background: rgba(15, 31, 64, 0.85);
+    border: 1px solid rgba(56, 189, 248, 0.32);
+    border-radius: 12px;
+    padding: 0.85rem 1.2rem;
+    margin-bottom: 0.75rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
